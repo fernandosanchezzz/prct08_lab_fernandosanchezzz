@@ -51,7 +51,6 @@ export function restaurarBackup(ori: string, dest: string) {
 
     let count = 0;
     const elementos = fs.readdirSync(ori);
-
     fs.cpSync(ori, dest, {recursive: true});
     count++;
 
